@@ -1,13 +1,14 @@
 # 一個人有多少錢才會感到幸福？
 
 ## 關於我（About Me）
-我是一名生科系學生，對利用資料分析了解日常生活中的問題感興趣。
+海洋大學生科系4A黃昱翔
+學號0123B008
 
 ## 研究問題（My Question）
 各國人均 GDP 越高，人民的幸福程度是否越高？
 
 ## 資料來源（My Dataset）
-本研究選取國際貨幣基金組織（IMF）於 2024 年 3 月發布的文章中 10 個國家的資料，涵蓋 2020–2022 年。人均 GDP 經購買力平價（PPP）調整，以 2017 年國際元表示。幸福指數的範圍為 0 至 10 分。
+本研究選取國際貨幣基金組織（IMF）於 2024 年 3 月發布的文章中 10 個國家的資料，涵蓋 2020–2022 年。人均 GDP 經購買力評價（PPP）調整，以 2017 年表示。幸福指數的範圍為 0 至 10 分。
 
 - [IMF：Looking Beyond GDP](https://www.imf.org/-/media/files/publications/fandd/article/2024/03/picture-this0324.pdf)
 - 原始資料來源：IMF 世界經濟展望（2023 年 10 月）及 2023 年世界幸福報告。
@@ -45,7 +46,7 @@ plt.scatter(df['GDP_per_capita'], df['Happiness'])
 繪製散佈圖，呈現兩個變數之間的關係。
 
 ## 生成式 AI 的使用（How I Used GenAI）
-我使用 ChatGPT 協助整理專題內容及撰寫簡單的 Python 程式碼，並了解到相關性不代表因果關係。（實際執行 Notebook 後，可依個人經驗修改此段。）
+我使用 ChatGPT 協助整理專題內容及撰寫簡單的 Python 程式碼，並了解到相關性不代表因果關係。
 
 ## 學習心得（What I Learned）
 研究結果顯示，金錢與幸福感具有一定的關聯，但金錢並非唯一因素。本研究僅選取少數國家，因此無法代表全球所有國家。此外，人均 GDP 不等於個人所得，因此無法直接推算一個人需要多少錢才會感到幸福。
@@ -54,4 +55,3 @@ plt.scatter(df['GDP_per_capita'], df['Happiness'])
 [開啟 Python Notebook](notebook/happiness_analysis.ipynb)
 
 ## 專題示範影片（Project Demo Video）
-請自行錄製操作示範影片，儲存為 `video/project_demo.mp4`，並於上傳後加入影片連結。
