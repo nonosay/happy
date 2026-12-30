@@ -63,6 +63,6 @@ plt.scatter(df['GDP_per_capita'], df['Happiness'])
 [開啟 Python Notebook](notebook/happiness_analysis.ipynb)
 
 ## 專題示範影片（Project Demo Video）
-<<<<<<< HEAD:README (1).md
+
 [點擊觀看專題示範影片](video/project_demo.mp4)
 
