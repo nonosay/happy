@@ -1,7 +1,15 @@
 # 一個人有多少錢才會感到幸福？
 
 ## 關於我（About Me）
+<<<<<<< HEAD:README (1).md
+<<<<<<< HEAD:README (1).md
 我是海大生科4A 黃昱翔
+=======
+海洋大學生科系4A黃昱翔
+>>>>>>> 8d7c06cd00f4ab74cf3a8b4a4222244b7cf94da5:README.md
+=======
+海洋大學生科系4A黃昱翔
+>>>>>>> 8d7c06cd00f4ab74cf3a8b4a4222244b7cf94da5:README.md
 學號0123B008
 
 ## 研究問題（My Question）
@@ -55,3 +63,6 @@ plt.scatter(df['GDP_per_capita'], df['Happiness'])
 [開啟 Python Notebook](notebook/happiness_analysis.ipynb)
 
 ## 專題示範影片（Project Demo Video）
+<<<<<<< HEAD:README (1).md
+[點擊觀看專題示範影片](video/project_demo.mp4)
+
