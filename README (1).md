@@ -64,3 +64,4 @@ plt.scatter(df['GDP_per_capita'], df['Happiness'])
 
 ## 專題示範影片（Project Demo Video）
 
+[點擊觀看專題示範影片](video/project_demo.mp4)
